@@ -1,0 +1,14 @@
+
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg[binary]
+pgvector
+python-dotenv
+pydantic
+pydantic-settings
+httpx
+redis
+sentence-transformers==6.3.0
+torch
+transformers
